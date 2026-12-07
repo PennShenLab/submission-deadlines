@@ -306,20 +306,7 @@
 #   note: ACM Transactions on Intelligent Systems and Technology calls for special issue on Reliable Artificial Intelligence for Digital Health. Submissions must be prepared according to the TIST submission guidelines (https://dl.acm.org/journal/tist/author-guidelines) and must be submitted via Manuscript Central (https://mc.manuscriptcentral.com/tist). The special issue will also consider extended versions of papers published at conferences.
 #   sub: ML
   
-- title: ACL
-  year: 2025
-  id: ACL25
-  full_name: Annual Meeting of the Association for Computational Linguistics
-  link: https://2025.aclweb.org/
-  deadline: 2025/02/15 23:59
-  timezone: America/New_York
-  place: Vienna, Austria
-  date: July 27 - August 1, 2025
-  start: 07/27/2025
-  end: 08/1/2025  
-  note: 'NA'
-  sub: ML
-  
+ 
 # - title: ACLLM
 #   year: 2024
 #   id: ACLLM24
