@@ -1,4 +1,19 @@
 ---
+
+- title: ACL
+  year: 2027
+  id: acl27
+  full_name: Association for Computational Linguistics
+  link: https://2027.aclweb.org
+  deadline: 2027/1/4 23:59
+  timezone: UTC-12
+  place: Kyoto, Japan
+  date: August 17 - 22, 2027
+  start: 8/17/2027
+  end: 8/22/2027
+  hindex: 157
+  sub: NLP
+  
 - title: IPMI
   year: 2026
   id: IPMI26
@@ -1821,19 +1836,6 @@
 #   sub: ML
 #   note: Mandatory abstract deadline on Oct 8, 2021. More info <a href='http://www.aistats.org/aistats2022/cfp.html'>here</a>.
 
-- title: ACL
-  year: 2027
-  id: acl27
-  full_name: Association for Computational Linguistics
-  link: https://2027.aclweb.org/
-  deadline: 2027/01/04 23:59
-  timezone: UTC-12
-  place: Kyoto, Japan
-  date: August 17 - 22, 2027
-  start: 8/17/2027
-  end: 8/22/2027
-  hindex: 157
-  sub: NLP
 
 # - title: CVPR
 #   year: 2022
