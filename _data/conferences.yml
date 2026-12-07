@@ -380,14 +380,14 @@
   year: 2027
   id: ICHI27
   full_name: IEEE International Conference on Healthcare Informatics
-  link: https://openreview.net/group?id=IEEE.org/ICHI/2027/Conference
-  deadline: 2026/10/14 23:59
+  link: https://ichi2027.github.io/ICHI2027/
+  deadline: 2027/01/25 23:59
   timezone: America/New_York
   place: Washington DC, United States
   date: June 11 - 14, 2027
   start: 06/11/2027
   end: 06/14/2027  
-  note: early bird submission track and main track
+  note: full paper submission due Feb 1
   sub: MHI
 
 - title: ISBI
@@ -591,46 +591,31 @@
   
 
 - title: MICCAI
-  year: 2026
-  id: miccai2026
+  year: 2027
+  id: miccai2027
   full_name: Medical Image Computing and Computer Assisted Intervention
-  link: http://www.miccai.org/events/upcoming-conferences/
-  deadline: 2026/02/26 23:59
+  link: https://conferences.miccai.org/2027
+  deadline: 2027/02/11 23:59
   timezone: America/New_York
-  place: Abu Dhabi, UAE
-  date: October 4 - October 8, 2026
-  start: 10/4/2026
-  end: 10/8/2026
+  place:Auckland, New Zealand
+  date: September 27 - October 1, 2027
+  start: 9/27/2027
+  end: 10/1/2027
   hindex: 46
   sub: IM
-  note: Submission info see <a href='https://conferences.miccai.org/2026/en/'>here</a> for updates.
+  note: Full paper submission due Feb 25
   paperslink: http://www.miccai.org/events/upcoming-conferences/  
 
-# - title: MICCAI
-#   year: 2026
-#   id: miccai2026
-#   full_name: Medical Image Computing and Computer Assisted Intervention
-#   link: https://conferences.miccai.org/2026/en/
-#   deadline: 2026/02/26 23:59
-#   timezone: America/New_York
-#   place: Abu Dhabi, United Arab Emirates
-#   date: October 04 - 08, 2026
-#   start: 10/04/2026
-#   end: 10/08/2026
-#   sub: CV
-#   note: Abstract deadline on Feb 12 2026
-
-
 - title: AIME
-  year: 2026
-  id: AIME26
-  link: https://aime26.aimedicine.info/
-  deadline: 2026/02/17 23:59
+  year: 2027
+  id: AIME27
+  link: https://aime27.aimedicine.info/
+  deadline: 2027/01/31 23:59
   timezone: America/New_York
-  date: July 7 - 10, 2026
-  start: 07/07/2026
-  end: 07/10/2026
-  place: Ottawa, Canada
+  date: July 6 - 7, 2027
+  start: 07/06/2027
+  end: 07/07/2027
+  place: Amsterdam, Netherlands
   sub: MHI
   note: 'Various Deadlines'
   full_name: International Conference of Artificial Intelligence in Medicine
@@ -888,17 +873,17 @@
 #   full_name: Alzheimer's Association International Conference
   
 - title: ACM-BCB
-  year: 2026
-  id: acmbcb26
+  year: 2027
+  id: acmbcb27
   link: https://acm-bcb.org/
-  deadline: 2026/02/27 23:59
+  deadline: 2027/03/19 23:59
   timezone: America/New_York
-  date: June 30 - July 3, 2026
-  start: 06/30/2026
-  end: 07/03/2026
-  place: Rende (Cosenza), Italy
+  date: August 10 - August 13, 2027
+  start: 08/10/2027
+  end: 08/13/2027
+  place: Boston, USA
   sub: BI
-  note: Notification of acceptance in two months?
+  note: Full paper submission due March 26
   full_name: ACM Conference on Bioinformatics, Computational Biology, and Health Informatics
 
 - title: AMIA
@@ -1075,15 +1060,15 @@
   
 - title: KDD
   hindex: 30
-  year: 2026
-  id: kdd26
-  link: https://kdd2026.kdd.org/
-  deadline: 2026/02/08 23:59
+  year: 2027
+  id: kdd27
+  link: https://kdd2027.kdd.org/
+  deadline: 2027/02/08 23:59
   timezone: UTC-12
-  date: August 9-13, 2026
-  start: 8/09/2026
-  end: 8/13/2026
-  place: Jeju, Korea
+  date: August 1-5, 2027
+  start: 8/01/2027
+  end: 8/05/2027
+  place: San Jose, USA
   sub: DM
   full_name: Knowledge Discovery and Data Mining
   note: .
@@ -1385,21 +1370,21 @@
 #   note: Mandatory abstract deadline on Jan 27, 2021. More info <a href='https://s2021.siggraph.org/program/technical-papers/'>here</a>.
 #   paperslink: https://s2021.siggraph.org/full-program/
 
-# - title: ICML
-#   year: 2021
-#   id: icml21
-#   full_name: International Conference on Machine Learning
-#   link: https://icml.cc/Conferences/2021
-#   deadline: 2021/02/04 23:59
-#   abstract_deadline: 2021/01/28 23:59
-#   timezone: UTC-12
-#   place: Vienna, Austria
-#   date: July 18 - 24, 2021
-#   start: 7/18/2021
-#   end: 7/24/2021
-#   hindex: 135
-#   sub: ML
-#   note: Mandatory abstract deadline on Jan 28, 2021. More info <a href='https://icml.cc/Conferences/2021/'>here</a>.
+- title: ICML
+  year: 2027
+  id: icml27
+  full_name: International Conference on Machine Learning
+  link: https://icml.cc/Conferences/2021
+  deadline: 2027/01/22 23:59
+  abstract_deadline: 2027/01/14 23:59
+  timezone: UTC-12
+  place: Rio de Janeiro, Brazil
+  date: July 31 - August 6, 2027
+  start: 7/31/2027
+  end: 8/06/2027
+  hindex: 135
+  sub: ML
+  note: OpenReview account creation deadline: December 31, 2026 AOE. (If you do not already have an OpenReview account, please register by this date, otherwise we cannot guarantee that your account will be activated in time.) Abstract submission deadline: January 14, 2027 Full paper submission deadline: January 22, 2027
 
 # - title: KDD
 #   year: 2021
@@ -1849,19 +1834,19 @@
 #   sub: ML
 #   note: Mandatory abstract deadline on Oct 8, 2021. More info <a href='http://www.aistats.org/aistats2022/cfp.html'>here</a>.
 
-# - title: ACL
-#   year: 2022
-#   id: acl22
-#   full_name: Association for Computational Linguistics
-#   link: https://2022.aclweb.org/
-#   deadline: 2021/11/15 23:59
-#   timezone: UTC-12
-#   place: Dublin, Ireland
-#   date: May 22 - 27, 2022
-#   start: 5/22/2022
-#   end: 5/27/2022
-#   hindex: 157
-#   sub: NLP
+- title: ACL
+  year: 2027
+  id: acl27
+  full_name: Association for Computational Linguistics
+  link: https://2027.aclweb.org/
+  deadline: 2027/01/04 23:59
+  timezone: UTC-12
+  place: Kyoto, Japan
+  date: August 17 - 22, 2027
+  start: 8/17/2027
+  end: 8/22/2027
+  hindex: 157
+  sub: NLP
 
 # - title: CVPR
 #   year: 2022
