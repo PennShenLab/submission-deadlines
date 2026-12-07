@@ -1,6 +1,18 @@
 ---
 
-
+- title: ACL
+  year: 2027
+  id: acl27
+  full_name: Association for Computational Linguistics
+  link: https://2027.aclweb.org/
+  deadline: 2027/01/04 23:59
+  timezone: America/New_York
+  place: Kyoto, Japan
+  date: August 17 - 22, 2027
+  start: 08/17/2027
+  end: 08/22/2027  
+  note: ARR
+  sub: NLP
   
 - title: IPMI
   year: 2026
